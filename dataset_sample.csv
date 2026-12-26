@@ -1,0 +1,19 @@
+cgpa,technical_score,soft_score,activity_score,assessment_score,coding_interest,design_interest,analytics_interest,people_interest,career
+8.6,88,70,58,84,1,0,0,0,Software Developer
+8.2,85,68,52,80,1,0,0,0,Software Developer
+7.4,82,66,50,74,1,1,0,0,Web Developer
+7.6,79,70,56,76,1,1,0,0,Web Developer
+8.4,82,74,54,82,0,0,1,0,Data Analyst
+8.0,78,72,48,79,0,0,1,0,Data Analyst
+7.2,64,86,74,78,0,1,0,0,UI/UX Designer
+7.5,67,84,70,76,0,1,0,1,UI/UX Designer
+7.3,73,72,46,72,1,0,0,0,Software Tester
+7.8,84,65,44,78,1,0,1,0,Database Administrator
+7.9,86,70,52,82,1,0,0,0,Cybersecurity Analyst
+6.8,62,78,56,68,0,0,0,1,IT Support Specialist
+7.8,58,88,74,77,0,0,1,1,Business Analyst
+7.0,49,86,82,72,0,1,0,1,Digital Marketing Specialist
+7.2,38,92,86,75,0,0,0,1,HR Executive
+7.1,36,90,85,74,0,0,0,1,Business Development Executive
+7.6,52,88,88,78,0,0,0,1,Project Coordinator
+7.7,79,90,82,81,1,0,0,1,Technical Trainer
